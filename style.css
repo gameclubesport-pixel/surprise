@@ -1,0 +1,7 @@
+body{margin:0;background:#111;color:#fff;font-family:Arial;text-align:center}
+#intro,#gallery{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+#gift{font-size:110px;cursor:pointer;animation:b 1.5s infinite}
+#gallery{display:none}
+img{max-width:90vw;max-height:75vh;border-radius:16px;box-shadow:0 0 20px hotpink}
+.msg{margin-top:18px;color:pink;font-size:24px}
+@keyframes b{50%{transform:translateY(-10px)}}
